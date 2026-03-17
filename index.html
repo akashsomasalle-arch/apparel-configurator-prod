@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Apparel</title>
+    <script type="module" crossorigin src="./assets/index-g93wsRAj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-rlS4ilVe.css">
+  </head>
+  <body>
+    <div class="selectCategory">
+      <div id="pagination">
+        <div class="page-box active">1</div>
+        <div class="page-connector"></div>
+        <div class="page-box">2</div>
+      </div>
+      <h2 class="category-heading">Please select a model to configure</h2>
+      <div class="category-container">
+        <div class="category-wrapper" data-category="hoodie">
+          <div class="category-card">
+            <img src="./assets/icons/hoodie.png">
+          </div>
+          <button class="ui-category-config-button">Hoodie</button>
+        </div>
+        <div class="category-wrapper" data-category="jersey">
+          <div class="category-card">
+            <img src="./assets/icons/jersey.png">
+          </div>
+          <button class="ui-category-config-button">Jersey</button>
+        </div>
+      </div>
+    </div>
+    <div id="apparel-canvas-container" style="display: none;">
+      <div id="pagination">
+        <div class="page-box active">1</div>
+        <div class="page-connector"></div>
+        <div class="page-box">2</div>
+      </div>
+      <button id="mobile-menu-toggle">MENU</button>
+      <canvas id="apparel-canvas"></canvas>
+      <div id="left-menu"></div>
+      <div id="image-editor-container" style="display: none">
+        <div id="fabricjs-container">
+          <canvas id="fabric-canvas"></canvas>
+        </div>
+        <div class="image-buttons">
+          <button id="add-new-image-btn">Add Image</button>
+          <button id="apply-image-btn">Apply</button>
+        </div>
+      </div>
+      <div id="text-overlay-form" style="display: none">
+        <h3 class="fontcolor-heading">TEXT PROPERTIES</h3>
+        <div class="text-form-content">
+          <label>Color</label>
+          <div class="fontcolor-icons">
+            <input type="color" id="font-color-picker" value="#FFFFFF" />
+          </div>
+          <label id="number-label">Number</label>
+          <input
+            type="number"
+            id="input-number"
+            placeholder="Enter number"
+            min="1"
+            value="21"
+          />
+          <label id="name-label">Name</label>
+          <input type="text" id="input-name" placeholder="Enter name" value="Akash" />
+        </div>
+        <button id="apply-text-btn">Apply</button>
+      </div>
+      <div id="color-picker-form" style="display: none">
+        <h3 class="basecolor-heading">COLOR</h3>
+        <div class="basecolor-icons">
+          <input type="color" id="base-color-picker" value="#c87e41" />
+          <span class="icon-tooltip">Change Base Color</span>
+        </div>
+      </div>
+      <div class="texture-container" style="display: none">
+        <h3 class="texture-heading">TEXTURES</h3>
+        <div id="texture-colors-container"></div>
+      </div>
+      <button id="upload-btn" style="display: none">Upload Image</button>
+      <div id="custom-popup" style="display: none">
+        <div class="popup-content">
+          <p>Please click on Apply Image button</p>
+          <button id="popup-ok-btn">OK</button>
+        </div>
+      </div>
+      <div id="model-switcher">
+        <img id="switch-model-icon" src="" alt="Switch Model">
+        <span class="icon-tooltip" id="switcher-tooltip"></span>
+      </div>
+      <div id="auto-rotate-toggle">
+        <img id="rotate-icon" src="./assets/icons/auto-rotate.png">
+        <span class="icon-tooltip">Auto Rotate</span>
+        <!-- <svg id="rotate-icon" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+          <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.2"/>
+        </svg> -->
+      </div>
+    </div>
+  </body>
+</html>
